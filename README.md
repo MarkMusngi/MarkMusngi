@@ -40,7 +40,7 @@ I am particularly interested in building scalable, secure, and data-driven appli
 * NumPy
 
 ####  Mobile Development & Tools
-* Android Studio (Java)
+* Android Studio (Java) & Kotlin
 * Git / GitHub
 * Docker
 * Jira
