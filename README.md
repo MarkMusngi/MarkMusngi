@@ -10,7 +10,7 @@ Experienced in building **scalable server-side systems**, **RESTful APIs**, and 
 
 ---
 
-## 🛠 Technical Skills  
+## Technical Skills  
 
 **Languages:** Java, Python, C++, C  
 **Backend & Web:** Node.js, Express.js, REST APIs  
