@@ -1,7 +1,6 @@
 # Mark Christian Musngi
 **Computer Science Undergraduate** | De La Salle University  
 City of San Fernando, Pampanga, Philippines  
-[GitHub Profile](https://github.com/MarkMusngi)
 
 ---
 
