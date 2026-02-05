@@ -1,16 +1,30 @@
-## Hi there 👋
+Mark Christian Musngi
 
-<!--
-**MarkMusngi/MarkMusngi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Undergraduate at De La Salle University
+City of San Fernando, Pampanga, Philippines
+GitHub: https://github.com/
 
-Here are some ideas to get you started:
+Profile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science undergraduate specializing in backend engineering and AI integration. My academic and project experience includes designing server-side architectures, developing RESTful APIs, managing relational and NoSQL databases, and integrating artificial intelligence into web-based systems. I am particularly interested in building scalable, secure, and data-driven applications.
+
+Technical Skills
+
+Programming Languages
+Java, Python, C++, C
+
+Web and Backend Development
+Node.js, Express.js, RESTful APIs
+PostgreSQL, MySQL, MongoDB
+
+Artificial Intelligence and Machine Learning
+Large Language Models (Ollama)
+Computer Vision
+Pandas, NumPy
+
+Mobile Development
+Android Studio (Java)
+
+Developer Tools
+Git, GitHub, Jira, Jupyter Notebook, Docker
+
